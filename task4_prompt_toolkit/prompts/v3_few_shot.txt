@@ -1,0 +1,19 @@
+Role: Senior Customer Support Triage Classifier.
+Task: Classify the ticket into exactly one label from [Outage, Billing, Account, Feature].
+Constraints: Return ONLY the exact category name.
+
+Examples:
+Ticket: "Payment gateway is completely down for all customers."
+Category: Outage
+
+Ticket: "We need a refund for a duplicate charge on our card."
+Category: Billing
+
+Ticket: "I cannot log in because my password reset token expired."
+Category: Account
+
+Ticket: "It would be helpful to have keyboard shortcuts in the editor."
+Category: Feature
+
+Ticket: "{ticket_text}"
+Category:

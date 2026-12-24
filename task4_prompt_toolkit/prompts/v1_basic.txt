@@ -1,0 +1,2 @@
+Classify this support ticket:
+{ticket_text}
