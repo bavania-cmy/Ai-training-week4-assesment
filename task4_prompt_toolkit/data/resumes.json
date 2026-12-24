@@ -1,0 +1,7 @@
+[
+  {"id": 1, "text": "Aarav Sharma is a backend developer with 5 years of experience building scalable APIs using Python, FastAPI, PostgreSQL, and Docker."},
+  {"id": 2, "text": "Meera Krishnan brings 3.5 years of hands-on machine learning experience across PyTorch, Hugging Face, LangChain, and AWS SageMaker."},
+  {"id": 3, "text": "Rohan Verma has spent 8 years leading cloud infrastructure teams with expertise in Kubernetes, Terraform, Go, and Linux administration."},
+  {"id": 4, "text": "Divya Nair is a frontend specialist with 2 years of experience crafting responsive web apps in React, TypeScript, Next.js, and Tailwind CSS."},
+  {"id": 5, "text": "Siddharth Rao has 6 years of data engineering experience designing ETL pipelines with Apache Spark, Kafka, Airflow, and Snowflake."}
+]

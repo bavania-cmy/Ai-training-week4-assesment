@@ -1,0 +1,17 @@
+[
+  {"id": 1, "text": "Production checkout API returning 502 Bad Gateway for all users.", "category": "Outage"},
+  {"id": 2, "text": "We were double-charged $499 on invoice #9012 this morning.", "category": "Billing"},
+  {"id": 3, "text": "Locked out of my account after resetting 2FA on my new phone.", "category": "Account"},
+  {"id": 4, "text": "Would love an option to export weekly analytics reports as PDF.", "category": "Feature"},
+  {"id": 5, "text": "Database cluster is unreachable across US-East; entire app is down.", "category": "Outage"},
+  {"id": 6, "text": "Need to update our billing credit card before next week's renewal.", "category": "Billing"},
+  {"id": 7, "text": "New hire didn't receive their SSO workspace invite link.", "category": "Account"},
+  {"id": 8, "text": "Can you add dark mode to the mobile dashboard?", "category": "Feature"},
+  {"id": 9, "text": "Webhook deliveries have been failing with timeouts for 30 minutes.", "category": "Outage"},
+  {"id": 10, "text": "Why does our March statement include a $50 overage fee?", "category": "Billing"},
+  {"id": 11, "text": "Getting 'Permission Denied' when trying to access the admin console.", "category": "Account"},
+  {"id": 12, "text": "Please support Slack notifications when a build fails.", "category": "Feature"},
+  {"id": 13, "text": "Login page is throwing a 500 internal server error for everyone.", "category": "Outage"},
+  {"id": 14, "text": "Requesting a tax-exempt invoice copy for our annual subscription.", "category": "Billing"},
+  {"id": 15, "text": "Forgot my security question and cannot change my email address.", "category": "Account"}
+]

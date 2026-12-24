@@ -1,0 +1,6 @@
+Role: Customer Support Triage Classifier.
+Task: Classify the ticket into exactly one category: Outage, Billing, Account, or Feature.
+Constraints: Output ONLY the single category word. Do not add punctuation, explanations, or extra text.
+
+Ticket: {ticket_text}
+Category:
